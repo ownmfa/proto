@@ -6,7 +6,7 @@ from api import ownmfa_app_identity_pb2 as api_dot_ownmfa__app__identity__pb2
 from google.protobuf import empty_pb2 as google_dot_protobuf_dot_empty__pb2
 
 
-class AppIdentityServiceStub(object):
+class AppIdentityServiceStub:
     """AppIdentityService contains functions to query and modify applications and identities.
     """
 
@@ -78,7 +78,7 @@ class AppIdentityServiceStub(object):
                 _registered_method=True)
 
 
-class AppIdentityServiceServicer(object):
+class AppIdentityServiceServicer:
     """AppIdentityService contains functions to query and modify applications and identities.
     """
 
@@ -237,7 +237,7 @@ def add_AppIdentityServiceServicer_to_server(servicer, server):
 
 
  # This class is part of an EXPERIMENTAL API.
-class AppIdentityService(object):
+class AppIdentityService:
     """AppIdentityService contains functions to query and modify applications and identities.
     """
 
