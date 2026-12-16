@@ -6,7 +6,7 @@ from api import ownmfa_org_pb2 as api_dot_ownmfa__org__pb2
 from google.protobuf import empty_pb2 as google_dot_protobuf_dot_empty__pb2
 
 
-class OrgServiceStub(object):
+class OrgServiceStub:
     """OrgService contains functions to query and modify organizations.
     """
 
@@ -43,7 +43,7 @@ class OrgServiceStub(object):
                 _registered_method=True)
 
 
-class OrgServiceServicer(object):
+class OrgServiceServicer:
     """OrgService contains functions to query and modify organizations.
     """
 
@@ -118,7 +118,7 @@ def add_OrgServiceServicer_to_server(servicer, server):
 
 
  # This class is part of an EXPERIMENTAL API.
-class OrgService(object):
+class OrgService:
     """OrgService contains functions to query and modify organizations.
     """
 

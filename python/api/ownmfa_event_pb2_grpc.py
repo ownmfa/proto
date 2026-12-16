@@ -5,7 +5,7 @@ import grpc
 from api import ownmfa_event_pb2 as api_dot_ownmfa__event__pb2
 
 
-class EventServiceStub(object):
+class EventServiceStub:
     """EventService contains functions to query identity events.
     """
 
@@ -27,7 +27,7 @@ class EventServiceStub(object):
                 _registered_method=True)
 
 
-class EventServiceServicer(object):
+class EventServiceServicer:
     """EventService contains functions to query identity events.
     """
 
@@ -66,7 +66,7 @@ def add_EventServiceServicer_to_server(servicer, server):
 
 
  # This class is part of an EXPERIMENTAL API.
-class EventService(object):
+class EventService:
     """EventService contains functions to query identity events.
     """
 

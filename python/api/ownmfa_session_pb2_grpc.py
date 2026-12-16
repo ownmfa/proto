@@ -6,7 +6,7 @@ from api import ownmfa_session_pb2 as api_dot_ownmfa__session__pb2
 from google.protobuf import empty_pb2 as google_dot_protobuf_dot_empty__pb2
 
 
-class SessionServiceStub(object):
+class SessionServiceStub:
     """SessionService contains functions to create sessions and keys.
     """
 
@@ -38,7 +38,7 @@ class SessionServiceStub(object):
                 _registered_method=True)
 
 
-class SessionServiceServicer(object):
+class SessionServiceServicer:
     """SessionService contains functions to create sessions and keys.
     """
 
@@ -101,7 +101,7 @@ def add_SessionServiceServicer_to_server(servicer, server):
 
 
  # This class is part of an EXPERIMENTAL API.
-class SessionService(object):
+class SessionService:
     """SessionService contains functions to create sessions and keys.
     """
 

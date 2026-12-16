@@ -1,6 +1,6 @@
 .PHONY: generate version go python ruby cpp php tag clean
 
-VERSION = 1.1.23
+VERSION = 1.1.24
 
 generate: version
 	docker compose --progress plain build --no-cache --pull
